@@ -1,0 +1,14 @@
+{
+    "name": "ants",
+    "private": true,
+    "description": "A calm ant colony seen from above: drop food and watch them find it, dig, hunt and swarm after rain.",
+    "type": "module",
+    "scripts": {
+        "postinstall": "node -e \"require('fs').cpSync('node_modules/toybox-kit/src', 'public/vendor/toybar', { recursive: true })\"",
+        "start": "npx serve public",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "toybox-kit": "github:BeniaminDan/toybox-kit#v0.1.1"
+    }
+}
